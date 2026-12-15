@@ -1,0 +1,11 @@
+Flask==3.1.1
+Flask-Mail==0.10.0
+Flask-Security==5.6.2
+Flask-SQLAlchemy==3.1.1
+SQLAlchemy==2.0.41
+bcrypt==4.3.0
+python-dateutil==2.9.0.post0
+celery==5.5.3
+redis==6.2.0
+pdfkit==1.0.0
+matplotlib==3.10.3
