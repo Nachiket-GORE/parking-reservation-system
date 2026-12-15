@@ -121,14 +121,3 @@ python -m celery -A backend.app_celery:celery_app beat --loglevel=info
 
 The scheduler checks parking reminders every minute, sends daily reminders at noon in Asia/Kolkata and generates reports on the first of the month for the previous UTC calendar month.
 
-## Demo scope
-
-Use fictional driver and payment details. The wallet simulates transactions. Browser tokens are stored in local storage. Before public hosting, add session expiry and revocation, rate limiting, HTTPS and a production web server.
-
-Keep `instance/`, SMTP credentials, personal reports and scheduler files private. The included [.gitignore](.gitignore) excludes local runtime data.
-
-### Prevent accidental commits
-
-Run `git config --local core.hooksPath .githooks` once per clone to enable the included pre-commit check. If you already use custom Git hooks, call `python scripts/check_privacy.py` from your existing pre-commit hook instead.
-
-The check inspects staged files for ignored paths, SQLite and PDF headers, and common mail password assignments. GitHub Actions runs the same check after a push. Review staged changes before publishing because pattern checks cannot detect every secret.
